@@ -9,8 +9,20 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        // background: "var(--background)",
+        // foreground: "var(--foreground)",
+        "light-text": "#000000",
+        "light-bg": "#f5f5f5",
+        "light-color": "#f97316",
+        "light-button-accent": "#f97316",
+        "light-text-muted": "#787878",
+        "light-muted": "#c8c8c8",
+        "dark-text": "#ffffff",
+        "dark-bg": "#121212",
+        "dark-color": "#e34d0a",
+        "dark-button-accent": "#e34d0a",
+        "dark-text-muted": "#969696",
+        "dark-muted": "#242424",
       },
     },
   },

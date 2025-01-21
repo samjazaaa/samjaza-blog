@@ -54,17 +54,15 @@ export default function RootLayout({
     <html
       lang="en"
       className={cx(
-        "text-black bg-white dark:text-white dark:bg-black",
+        "text-light-text bg-light-bg dark:text-dark-text dark:bg-dark-bg",
         geistSans.variable,
         geistMono.variable
       )}
     >
-      <body className="antialiased max-w-xl mx-4 mt-8 lg:mx-auto">
-        <main className="flex-auto min-w-0 mt-6 flex flex-col px-2 md:px-0">
-          <Navbar />
-          {children}
-          <Footer />
-        </main>
+      <body className="antialiased">
+        <Navbar />
+        {children}
+        <Footer />
       </body>
     </html>
   );
