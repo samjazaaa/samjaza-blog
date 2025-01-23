@@ -18,7 +18,6 @@ export default {
         "light-text-muted": "#787878",
         "light-text-inverted": "#ffffff",
         "light-muted": "#c8c8c8",
-
         "dark-text": "#ffffff",
         "dark-bg": "#121212",
         "dark-color": "#e34d0a",
