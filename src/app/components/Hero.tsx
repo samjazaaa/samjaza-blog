@@ -1,19 +1,47 @@
-import { FC } from "react";
-import MainSection from "./MainSection";
+import { Github, Globe, Linkedin, Twitter, Box } from "lucide-react";
 import Image from "next/image";
-import { Globe } from "lucide-react";
+import React, { FC } from "react";
+import CopyButton from "./CopyButton";
+import MainSection from "./MainSection";
 
 interface HeroProps {}
 
 const Hero: FC<HeroProps> = ({}) => {
-  const profiles: { network: string; url: string }[] = [];
-
-  // TODO const SOCIAL_ICONS = {};
+  const profiles: {
+    network: string;
+    username?: string;
+    url: string;
+    Icon: React.ReactElement;
+  }[] = [
+    {
+      network: "LinkedIn",
+      url: "https://www.linkedin.com/in/felix-kn%C3%B6rr-99418b212/",
+      Icon: <Linkedin size={14} />,
+    },
+    {
+      network: "X",
+      username: "Samjazaaa",
+      url: "https://x.com/Samjazaaa",
+      Icon: <Twitter size={14} />,
+    },
+    {
+      network: "GitHub",
+      username: "samjazaaa",
+      url: "https://github.com/samjazaaa",
+      Icon: <Github size={14} />,
+    },
+    {
+      network: "HackTheBox",
+      username: "Samjaza",
+      url: "https://app.hackthebox.com/profile/990637",
+      Icon: <Box size={14} />,
+    },
+  ];
 
   return (
     <MainSection>
       <div className="flex flex-col gap-8">
-        <figure className="print:hidden w-fit relative">
+        <figure className="w-fit relative md:flex md:items-center md:justify-center">
           <Image
             className="shadow-lg shadow-skin-hues"
             src="/samjaza.png"
@@ -38,22 +66,8 @@ const Hero: FC<HeroProps> = ({}) => {
             Erlangen, Germany
           </div>
           <footer className="mt-2 flex gap-1 text-sm">
-            <div className="relative flex items-center">
-              <div>
-                <span>Copied!</span>
-                <div>
-                  <div></div>
-                </div>
-              </div>
-              <button>
-                <svg></svg>
-                <span>MailSym</span>
-              </button>
-            </div>
-            {profiles.map(({ network, url }) => {
-              // TODO const Icon = SOCIAL_ICONS[network];
-              const Icon = () => <>Icon</>;
-
+            <CopyButton content="foo@bar.com" />
+            {profiles.map(({ network, url, Icon }) => {
               return (
                 <a
                   href={url}
@@ -61,8 +75,9 @@ const Hero: FC<HeroProps> = ({}) => {
                   target="_blank"
                   rel="noopener noreferrer"
                   key={network}
+                  className="inline-flex size-8 items-center justify-center rounded-md p-1 transition-all duration-500 ease-linear text-light-color dark:text-dark-color hover:text-light-text-inverted dark:hover:text-dark-text-inverted hover:bg-light-button-accent dark:hover:bg-dark-button-accent"
                 >
-                  <Icon />
+                  {Icon}
                 </a>
               );
             })}
