@@ -5,12 +5,10 @@ import { FC, useState } from "react";
 interface ThemeSwitchProps {}
 
 const ThemeSwitch: FC<ThemeSwitchProps> = ({}) => {
-  const systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches
-    ? "dark"
-    : "light";
+  const systemTheme = "dark"; // TODO window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
 
   const getInitialTheme = () => {
-    const stored = localStorage.getItem("theme");
+    const stored = null; // TODO localStorage.getItem("theme");
 
     if (stored !== null) {
       return stored;
