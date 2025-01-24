@@ -23,6 +23,7 @@ const ThemeSwitch: FC<ThemeSwitchProps> = ({}) => {
   const changeTheme = (value: string) => {
     setCurrentTheme(value);
     const appliedTheme = value === "system" ? systemTheme : value;
+    // TODO this is not working; replace with proper theme provider
     document.documentElement.classList.remove("light", "dark");
     document.documentElement.classList.add(appliedTheme);
     localStorage.setItem("theme", value);
