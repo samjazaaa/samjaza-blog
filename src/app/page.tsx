@@ -1,5 +1,6 @@
 import Hero from "./components/Hero";
 import MainSection from "./components/MainSection";
+import ThemeSwitch from "./components/ThemeSwitch";
 
 export default function Home() {
   return (
@@ -14,7 +15,7 @@ export default function Home() {
               up this empty space until I know what I want to type here.
             </p>
           </MainSection>
-          <p>ThemeSwitch</p>
+          <ThemeSwitch />
         </div>
         <div className="space-y-12 md:col-span-4">
           <p>Experience</p>
