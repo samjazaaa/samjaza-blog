@@ -1,6 +1,6 @@
-import { FC } from "react";
+import React, { FC } from "react";
 import MainSection from "./MainSection";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Github } from "lucide-react";
 
 interface ExperienceProps {
   className?: string;
@@ -18,7 +18,7 @@ type Work = {
   highlights: string[];
   responsabilities?: string[];
   achievements?: string[];
-  skills: string[];
+  skills?: { name: string; Icon?: React.ReactElement }[];
 };
 
 const Experience: FC<ExperienceProps> = ({ className = "" }) => {
@@ -41,7 +41,11 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
       achievements: [
         "Developing and maintaining web applications using JavaScript, HTML, and CSS. Collaborating with the team to implement new features and fix bugs.",
       ],
-      skills: ["React", "Tailwind", "GitHub"],
+      skills: [
+        { name: "React", Icon: <div /> },
+        { name: "Tailwind", Icon: <div /> },
+        { name: "GitHub", Icon: <Github size={16} /> },
+      ],
     },
     {
       name: "Innovative Solutions",
@@ -64,7 +68,12 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
       achievements: [
         "Successfully implemented a feature that enhanced user authentication, improving security measures.",
       ],
-      skills: ["Python", "Django", "SQL", "Git"],
+      skills: [
+        { name: "Python", Icon: <div /> },
+        { name: "Django", Icon: <div /> },
+        { name: "SQL", Icon: <div /> },
+        { name: "Git", Icon: <div /> },
+      ],
     },
     {
       name: "Web Agency",
@@ -76,7 +85,10 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
       summary:
         "Assisted in developing client websites and applications. Gained hands-on experience with front-end and back-end technologies.",
       highlights: ["Completed several client projects successfully"],
-      skills: ["HTML", "CSS"],
+      skills: [
+        { name: "HTML", Icon: <div /> },
+        { name: "CSS", Icon: <div /> },
+      ],
     },
   ];
 
@@ -172,13 +184,76 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                         </div>
                       )}
 
-                      {(responsabilities || achievements) && <div></div>}
+                      {(responsabilities || achievements) && (
+                        <>
+                          <div className="md:after:from-light-bg dark:md:after:from-dark-bg dark:md:after:to-dark-bg/0 flex relative flex-col max-sm:h-auto gap-4 md:after:bg-gradient-to-t md:after:absolute md:after:bottom-0 md:after:w-full md:after:h-12 md:after:content-['']">
+                            {responsabilities && (
+                              <div className="flex flex-col gap-1">
+                                <h4>Responsabilities:</h4>
+                                <ul className="text-light-text-muted dark:text-dark-text-muted flex list-disc flex-col gap-2">
+                                  {responsabilities.map(
+                                    (responsability, index) => (
+                                      <li
+                                        className="ml-4 marker:text-light-color dark:marker:text-dark-color"
+                                        key={index}
+                                      >
+                                        {responsability}
+                                      </li>
+                                    ),
+                                  )}
+                                </ul>
+                              </div>
+                            )}
+                            {achievements && (
+                              <div className="flex flex-col gap-1">
+                                <h4>Achievements:</h4>
+                                <ul className="text-light-text-muted dark:text-dark-text-muted flex list-disc flex-col gap-2">
+                                  {achievements.map((achievement, index) => (
+                                    <li
+                                      className="ml-4 marker:text-light-color dark:marker:text-dark-color"
+                                      key={index}
+                                    >
+                                      {achievement}
+                                    </li>
+                                  ))}
+                                </ul>
+                              </div>
+                            )}
+                          </div>
+
+                          <button className="group/more w-fit cursor-pointer items-center justify-center gap-1.5 text-xs underline text-light-text-muted dark:text-dark-text-muted transition-all flex hover:text-light-text dark:hover:text-dark-text">
+                            <span>Show more</span>
+                            <ChevronDown
+                              size={16}
+                              className="group-hover/more:translate-y-0.5 duration-200 ease-out"
+                            />
+                          </button>
+
+                          <ul
+                            className="flex flex-wrap gap-2"
+                            aria-label="Technologies used"
+                          >
+                            {skills &&
+                              skills.map((skill, index) => {
+                                return (
+                                  <li
+                                    key={index}
+                                    className="bg-light-button-accent/20 dark:bg-dark-button-accent/20 border-light-color/20 dark:border-dark-color/20 text-light-color dark:text-dark-color flex gap-1 items-center border-solid border rounded-md px-2 py-0.5 text-xs"
+                                  >
+                                    {skill.Icon && skill.Icon}{" "}
+                                    <span>{skill.name}</span>
+                                  </li>
+                                );
+                              })}
+                          </ul>
+                        </>
+                      )}
                     </div>
                   </div>
                 </div>
               </li>
             );
-          }
+          },
         )}
       </ul>
     </MainSection>
