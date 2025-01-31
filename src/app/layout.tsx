@@ -54,9 +54,9 @@ export default function RootLayout({
     <html
       lang="en"
       className={cx(
-        "text-light-text bg-light-bg dark:text-dark-text dark:bg-dark-bg",
+        "bg-light-bg text-light-text dark:bg-dark-bg dark:text-dark-text",
         geistSans.variable,
-        geistMono.variable
+        geistMono.variable,
       )}
     >
       <body className="antialiased">

@@ -32,14 +32,14 @@ const ThemeSwitch: FC<ThemeSwitchProps> = ({}) => {
       <div className="group/theme flex items-center gap-2">
         <label
           htmlFor="themeSwitch"
-          className="flex items-center gap-1 text-sm font-medium leading-6 text-light-text dark:text-dark-text transition-transform ease-in-out group-hover/theme:rotate-45"
+          className="flex items-center gap-1 text-sm font-medium leading-6 text-light-text transition-transform ease-in-out group-hover/theme:rotate-45 dark:text-dark-text"
         >
           <SunMoon size={24} />
         </label>
         <select
           id="themeSwitch"
           name="themeSwitch"
-          className="focus:ring-light-color dark:focus:ring-dark-color ring-light-muted dark:ring-dark-muted block w-full rounded-md border-0 py-1.5 pl-3 pr-10 text-light-text dark:text-dark-text ring-1 ring-inset focus:ring-2 sm:text-sm sm:leading-6"
+          className="block w-full rounded-md border-0 py-1.5 pl-3 pr-10 text-light-text ring-1 ring-inset ring-light-muted focus:ring-2 focus:ring-light-color sm:text-sm sm:leading-6 dark:text-dark-text dark:ring-dark-muted dark:focus:ring-dark-color"
           value={currentTheme}
           onChange={(e) => changeTheme(e.target.value)}
         >

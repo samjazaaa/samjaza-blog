@@ -1,6 +1,16 @@
 import React, { FC } from "react";
 import MainSection from "./MainSection";
 import { ArrowUpRight, ChevronDown, Github } from "lucide-react";
+import {
+  SiReact,
+  SiTailwindcss,
+  SiPython,
+  SiDjango,
+  SiMysql,
+  SiGit,
+  SiHtml5,
+  SiCss3,
+} from "@icons-pack/react-simple-icons";
 
 interface ExperienceProps {
   className?: string;
@@ -42,8 +52,8 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
         "Developing and maintaining web applications using JavaScript, HTML, and CSS. Collaborating with the team to implement new features and fix bugs.",
       ],
       skills: [
-        { name: "React", Icon: <div /> },
-        { name: "Tailwind", Icon: <div /> },
+        { name: "React", Icon: <SiReact size={16} /> },
+        { name: "Tailwind", Icon: <SiTailwindcss size={16} /> },
         { name: "GitHub", Icon: <Github size={16} /> },
       ],
     },
@@ -69,10 +79,10 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
         "Successfully implemented a feature that enhanced user authentication, improving security measures.",
       ],
       skills: [
-        { name: "Python", Icon: <div /> },
-        { name: "Django", Icon: <div /> },
-        { name: "SQL", Icon: <div /> },
-        { name: "Git", Icon: <div /> },
+        { name: "Python", Icon: <SiPython size={16} /> },
+        { name: "Django", Icon: <SiDjango size={16} /> },
+        { name: "SQL", Icon: <SiMysql size={16} /> },
+        { name: "Git", Icon: <SiGit size={16} /> },
       ],
     },
     {
@@ -86,8 +96,8 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
         "Assisted in developing client websites and applications. Gained hands-on experience with front-end and back-end technologies.",
       highlights: ["Completed several client projects successfully"],
       skills: [
-        { name: "HTML", Icon: <div /> },
-        { name: "CSS", Icon: <div /> },
+        { name: "HTML", Icon: <SiHtml5 size={16} /> },
+        { name: "CSS", Icon: <SiCss3 size={16} /> },
       ],
     },
   ];
@@ -122,11 +132,11 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                     <time dateTime={startDate}>{startYear}</time> -{" "}
                     <time dateTime={endDate}>{endYear}</time>
                   </header>
-                  <div className="relative flex flex-col pb-6 before:-ml-6 sm:col-span-10 before:w-px before:absolute before:bg-light-muted before:dark:bg-dark-muted before:h-full before:mt-2">
-                    <div className="absolute w-2 h-2 bg-light-muted dark:bg-dark-muted rounded-full mt-2 -translate-x-[1.71rem] ring ring-light-bg dark:ring-dark-bg" />
+                  <div className="relative flex flex-col pb-6 before:absolute before:-ml-6 before:mt-2 before:h-full before:w-px before:bg-light-muted sm:col-span-10 before:dark:bg-dark-muted">
+                    <div className="absolute mt-2 h-2 w-2 -translate-x-[1.71rem] rounded-full bg-light-muted ring ring-light-bg dark:bg-dark-muted dark:ring-dark-bg" />
                     <h3>
                       <div
-                        className="inline-flex items-center text-lg leading-tight group/link focus-visible:text-amber-500"
+                        className="group/link inline-flex items-center text-lg leading-tight focus-visible:text-amber-500"
                         aria-label={position + " - " + name}
                       >
                         <span>
@@ -147,7 +157,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                             <span className="inline-block text-light-color dark:text-dark-color">
                               <ArrowUpRight
                                 size={16}
-                                className="inline-block w-4 h-4 ml-1 transition-transform translate-y-px shrink-0 group-hover/link:-translate-y-1 group-hover/link:translate-x-1 group-focus-visible/link:-translate-y-1 group-focus-visible/link:translate-x-1 motion-reduce:transition-none"
+                                className="ml-1 inline-block h-4 w-4 shrink-0 translate-y-px transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 group-focus-visible/link:-translate-y-1 group-focus-visible/link:translate-x-1 motion-reduce:transition-none"
                                 aria-hidden="true"
                               />
                             </span>
@@ -165,7 +175,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                       {summary && (
                         <div className="flex flex-col gap-1">
                           <h4>Summary:</h4>
-                          <ul className="text-light-text-muted dark:text-dark-text-muted flex flex-col list-disc gap-2">
+                          <ul className="flex list-disc flex-col gap-2 text-light-text-muted dark:text-dark-text-muted">
                             {Array.isArray(summary) ? (
                               summary.map((item, index) => (
                                 <li
@@ -186,11 +196,11 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
 
                       {(responsabilities || achievements) && (
                         <>
-                          <div className="md:after:from-light-bg dark:md:after:from-dark-bg dark:md:after:to-dark-bg/0 flex relative flex-col max-sm:h-auto gap-4 md:after:bg-gradient-to-t md:after:absolute md:after:bottom-0 md:after:w-full md:after:h-12 md:after:content-['']">
+                          <div className="relative flex flex-col gap-4 max-sm:h-auto md:after:absolute md:after:bottom-0 md:after:h-12 md:after:w-full md:after:bg-gradient-to-t md:after:from-light-bg md:after:content-[''] dark:md:after:from-dark-bg dark:md:after:to-dark-bg/0">
                             {responsabilities && (
                               <div className="flex flex-col gap-1">
                                 <h4>Responsabilities:</h4>
-                                <ul className="text-light-text-muted dark:text-dark-text-muted flex list-disc flex-col gap-2">
+                                <ul className="flex list-disc flex-col gap-2 text-light-text-muted dark:text-dark-text-muted">
                                   {responsabilities.map(
                                     (responsability, index) => (
                                       <li
@@ -207,7 +217,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                             {achievements && (
                               <div className="flex flex-col gap-1">
                                 <h4>Achievements:</h4>
-                                <ul className="text-light-text-muted dark:text-dark-text-muted flex list-disc flex-col gap-2">
+                                <ul className="flex list-disc flex-col gap-2 text-light-text-muted dark:text-dark-text-muted">
                                   {achievements.map((achievement, index) => (
                                     <li
                                       className="ml-4 marker:text-light-color dark:marker:text-dark-color"
@@ -221,11 +231,11 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                             )}
                           </div>
 
-                          <button className="group/more w-fit cursor-pointer items-center justify-center gap-1.5 text-xs underline text-light-text-muted dark:text-dark-text-muted transition-all flex hover:text-light-text dark:hover:text-dark-text">
+                          <button className="group/more flex w-fit cursor-pointer items-center justify-center gap-1.5 text-xs text-light-text-muted underline transition-all hover:text-light-text dark:text-dark-text-muted dark:hover:text-dark-text">
                             <span>Show more</span>
                             <ChevronDown
                               size={16}
-                              className="group-hover/more:translate-y-0.5 duration-200 ease-out"
+                              className="duration-200 ease-out group-hover/more:translate-y-0.5"
                             />
                           </button>
 
@@ -238,7 +248,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                                 return (
                                   <li
                                     key={index}
-                                    className="bg-light-button-accent/20 dark:bg-dark-button-accent/20 border-light-color/20 dark:border-dark-color/20 text-light-color dark:text-dark-color flex gap-1 items-center border-solid border rounded-md px-2 py-0.5 text-xs"
+                                    className="flex items-center gap-1 rounded-md border border-solid border-light-color/20 bg-light-button-accent/20 px-2 py-0.5 text-xs text-light-color dark:border-dark-color/20 dark:bg-dark-button-accent/20 dark:text-dark-color"
                                   >
                                     {skill.Icon && skill.Icon}{" "}
                                     <span>{skill.name}</span>

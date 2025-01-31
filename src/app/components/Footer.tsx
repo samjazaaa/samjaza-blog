@@ -22,8 +22,8 @@ const Footer: FC<FooterProps> = ({}) => {
   };
 
   return (
-    <footer className=" w-full text-center mb-10 ">
-      <p className="py-4 border-t text-neutral-600 dark:text-neutral-300">
+    <footer className="mb-10 w-full text-center">
+      <p className="border-t py-4 text-neutral-600 dark:text-neutral-300">
         © {new Date().getFullYear()} Samjaza
       </p>
       <KeyboardManager />

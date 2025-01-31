@@ -81,7 +81,7 @@ const CustomMDX: FC<MDXRemoteProps> = (props) => {
             className: "anchor",
           }),
         ],
-        children
+        children,
       );
     };
 
