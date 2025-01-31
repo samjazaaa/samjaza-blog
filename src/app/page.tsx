@@ -1,6 +1,7 @@
 import Experience from "./components/Experience";
 import Hero from "./components/Hero";
 import MainSection from "./components/MainSection";
+import Projects from "./components/Projects";
 import ThemeSwitch from "./components/ThemeSwitch";
 
 export default function Home() {
@@ -20,7 +21,7 @@ export default function Home() {
         </div>
         <div className="space-y-12 md:col-span-4">
           <Experience />
-          <p>Projects</p>
+          <Projects />
           <p>Skills</p>
           <p>Education</p>
         </div>
