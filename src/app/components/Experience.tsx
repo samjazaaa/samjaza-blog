@@ -166,7 +166,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                       </div>
                     </h3>
                     {(location || location_type) && (
-                      <div>
+                      <div className="text-xs text-light-text-muted dark:text-dark-text-muted">
                         {location} {location && location_type && "-"}{" "}
                         {location_type}
                       </div>
@@ -238,25 +238,25 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                               className="duration-200 ease-out group-hover/more:translate-y-0.5"
                             />
                           </button>
-
-                          <ul
-                            className="flex flex-wrap gap-2"
-                            aria-label="Technologies used"
-                          >
-                            {skills &&
-                              skills.map((skill, index) => {
-                                return (
-                                  <li
-                                    key={index}
-                                    className="flex items-center gap-1 rounded-md border border-solid border-light-color/20 bg-light-button-accent/20 px-2 py-0.5 text-xs text-light-color dark:border-dark-color/20 dark:bg-dark-button-accent/20 dark:text-dark-color"
-                                  >
-                                    {skill.Icon && skill.Icon}{" "}
-                                    <span>{skill.name}</span>
-                                  </li>
-                                );
-                              })}
-                          </ul>
                         </>
+                      )}
+                      {skills && (
+                        <ul
+                          className="flex flex-wrap gap-2"
+                          aria-label="Technologies used"
+                        >
+                          {skills.map((skill, index) => {
+                            return (
+                              <li
+                                key={index}
+                                className="flex items-center gap-1 rounded-md border border-solid border-light-color/20 bg-light-button-accent/20 px-2 py-0.5 text-xs text-light-color dark:border-dark-color/20 dark:bg-dark-button-accent/20 dark:text-dark-color"
+                              >
+                                {skill.Icon && skill.Icon}{" "}
+                                <span>{skill.name}</span>
+                              </li>
+                            );
+                          })}
+                        </ul>
                       )}
                     </div>
                   </div>
