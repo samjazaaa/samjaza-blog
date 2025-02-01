@@ -1,3 +1,4 @@
+import Education from "./components/Education";
 import Experience from "./components/Experience";
 import Hero from "./components/Hero";
 import MainSection from "./components/MainSection";
@@ -24,7 +25,7 @@ export default function Home() {
           <Experience />
           <Projects />
           <Skills />
-          <p>Education</p>
+          <Education />
         </div>
       </main>
     </>
