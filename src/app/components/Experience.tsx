@@ -11,6 +11,7 @@ import {
   SiHtml5,
   SiCss3,
 } from "@icons-pack/react-simple-icons";
+import Expandable from "./Expandable";
 
 interface ExperienceProps {
   className?: string;
@@ -195,50 +196,40 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                       )}
 
                       {(responsabilities || achievements) && (
-                        <>
-                          <div className="relative flex flex-col gap-4 max-sm:h-auto md:after:absolute md:after:bottom-0 md:after:h-12 md:after:w-full md:after:bg-gradient-to-t md:after:from-light-bg md:after:content-[''] dark:md:after:from-dark-bg dark:md:after:to-dark-bg/0">
-                            {responsabilities && (
-                              <div className="flex flex-col gap-1">
-                                <h4>Responsabilities:</h4>
-                                <ul className="flex list-disc flex-col gap-2 text-light-text-muted dark:text-dark-text-muted">
-                                  {responsabilities.map(
-                                    (responsability, index) => (
-                                      <li
-                                        className="ml-4 marker:text-light-color dark:marker:text-dark-color"
-                                        key={index}
-                                      >
-                                        {responsability}
-                                      </li>
-                                    ),
-                                  )}
-                                </ul>
-                              </div>
-                            )}
-                            {achievements && (
-                              <div className="flex flex-col gap-1">
-                                <h4>Achievements:</h4>
-                                <ul className="flex list-disc flex-col gap-2 text-light-text-muted dark:text-dark-text-muted">
-                                  {achievements.map((achievement, index) => (
+                        <Expandable>
+                          {responsabilities && (
+                            <div className="flex flex-col gap-1">
+                              <h4>Responsabilities:</h4>
+                              <ul className="flex list-disc flex-col gap-2 text-light-text-muted dark:text-dark-text-muted">
+                                {responsabilities.map(
+                                  (responsability, index) => (
                                     <li
                                       className="ml-4 marker:text-light-color dark:marker:text-dark-color"
                                       key={index}
                                     >
-                                      {achievement}
+                                      {responsability}
                                     </li>
-                                  ))}
-                                </ul>
-                              </div>
-                            )}
-                          </div>
-
-                          <button className="group/more flex w-fit cursor-pointer items-center justify-center gap-1.5 text-xs text-light-text-muted underline transition-all hover:text-light-text dark:text-dark-text-muted dark:hover:text-dark-text">
-                            <span>Show more</span>
-                            <ChevronDown
-                              size={16}
-                              className="duration-200 ease-out group-hover/more:translate-y-0.5"
-                            />
-                          </button>
-                        </>
+                                  ),
+                                )}
+                              </ul>
+                            </div>
+                          )}
+                          {achievements && (
+                            <div className="flex flex-col gap-1">
+                              <h4>Achievements:</h4>
+                              <ul className="flex list-disc flex-col gap-2 text-light-text-muted dark:text-dark-text-muted">
+                                {achievements.map((achievement, index) => (
+                                  <li
+                                    className="ml-4 marker:text-light-color dark:marker:text-dark-color"
+                                    key={index}
+                                  >
+                                    {achievement}
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
+                          )}
+                        </Expandable>
                       )}
                       {skills && (
                         <ul
