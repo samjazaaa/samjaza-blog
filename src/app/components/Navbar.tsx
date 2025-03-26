@@ -23,7 +23,7 @@ const Navbar: FC<NavbarProps> = ({}) => {
   };
 
   return (
-    <aside className="-ml-[8px] mb-16 bg-light-color tracking-tight">
+    <aside className="-ml-[8px] w-full bg-accent tracking-tight">
       <div className="lg:sticky lg:top-20">
         <nav
           className="fade relative flex scroll-pr-6 flex-row items-start px-0 pb-0 md:relative md:overflow-auto"

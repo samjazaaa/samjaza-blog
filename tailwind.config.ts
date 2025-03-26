@@ -10,24 +10,6 @@ export default {
   theme: {
     extend: {
       colors: {
-        /*
-        "light-text": "#000000",
-        "light-bg": "#f5f5f5",
-        "light-color": "#f97316",
-        "light-button-accent": "#f97316",
-        "light-button-muted": "#f4efee",
-        "light-text-muted": "#787878",
-        "light-text-inverted": "#ffffff",
-        "light-muted": "#c8c8c8",
-        "dark-text": "#ffffff",
-        "dark-bg": "#121212",
-        "dark-color": "#e34d0a",
-        "dark-button-accent": "#e34d0a",
-        "dark-button-muted": "#1a1a1a",
-        "dark-text-muted": "#969696",
-        "dark-text-inverted": "#ffffff",
-        "dark-muted": "#242424",
-				*/
         background: "rgba(var(--background))",
         foreground: "rgba(var(--foreground))",
         card: {
@@ -51,8 +33,8 @@ export default {
           foreground: "rgba(var(--muted-foreground))",
         },
         accent: {
-          DEFAULT: "hsl(var(--accent))",
-          foreground: "hsl(var(--accent-foreground))",
+          DEFAULT: "rgba(var(--accent))",
+          foreground: "rgba(var(--accent-foreground))",
         },
         destructive: {
           DEFAULT: "hsl(var(--destructive))",

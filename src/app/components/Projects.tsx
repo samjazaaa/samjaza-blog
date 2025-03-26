@@ -72,7 +72,7 @@ const Projects: FC<ProjectsProps> = ({ className }) => {
               <div
                 key={name}
                 role="contentinfo"
-                className="grid-span-1 relative flex flex-col rounded-md bg-light-button-muted/50 p-5 shadow-sm ring-1 ring-light-muted dark:bg-dark-button-muted/50 dark:ring-dark-muted"
+                className="grid-span-1 relative flex flex-col rounded-md bg-muted/50 p-5 shadow-sm ring-1 ring-muted"
               >
                 <div className="flex items-center justify-between space-x-[10px]">
                   <div className="flex items-center gap-2">
@@ -80,13 +80,13 @@ const Projects: FC<ProjectsProps> = ({ className }) => {
                     <div className="flex items-center gap-2">
                       {isActive ? (
                         <a
-                          className="group flex items-center gap-2 text-lg decoration-dotted underline-offset-4 hover:text-light-color hover:underline dark:hover:text-dark-color"
+                          className="group flex items-center gap-2 text-lg decoration-dotted underline-offset-4 hover:text-accent-foreground hover:underline"
                           href={url}
                           title={name}
                           target="_blank"
                         >
                           {name}
-                          <span className="text-light-color transition ease-linear group-hover:-translate-y-0.5 group-hover:translate-x-0.5 dark:text-dark-color">
+                          <span className="text-accent-foreground transition ease-linear group-hover:-translate-y-0.5 group-hover:translate-x-0.5">
                             <ArrowUpRight size={16} />
                           </span>
                         </a>

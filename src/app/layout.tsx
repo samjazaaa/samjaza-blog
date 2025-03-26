@@ -61,7 +61,7 @@ export default function RootLayout({
       )}
       suppressHydrationWarning
     >
-      <body className="antialiased">
+      <body className="flex flex-col items-center antialiased">
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

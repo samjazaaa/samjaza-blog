@@ -43,17 +43,17 @@ const Hero: FC<HeroProps> = ({}) => {
       <div className="flex flex-col gap-8">
         <figure className="relative w-fit md:flex md:items-center md:justify-center">
           <Image
-            className="shadow-skin-hues shadow-lg"
+            className="rounded-lg bg-black shadow-md shadow-accent"
             src="/samjaza.png"
             width={128}
             height={128}
             alt="Samjaza"
           />
           <div className="pointer-events-none absolute -inset-2">
-            <div className="absolute -inset-y-8 right-0 w-px bg-light-color/50 [mask-image:linear-gradient(to_top,transparent,white_4rem,white_calc(100%-4rem),transparent)] dark:bg-dark-color/50"></div>
-            <div className="absolute -inset-y-8 left-0 w-px bg-light-color/50 [mask-image:linear-gradient(to_top,transparent,white_4rem,white_calc(100%-4rem),transparent)] dark:bg-dark-color/50"></div>
-            <div className="absolute -inset-x-8 bottom-0 h-px bg-light-color/50 [mask-image:linear-gradient(to_left,transparent,white_4rem,white_calc(100%-4rem),transparent)] dark:bg-dark-color/50"></div>
-            <div className="absolute -inset-x-8 top-0 h-px bg-light-color/50 [mask-image:linear-gradient(to_left,transparent,white_4rem,white_calc(100%-4rem),transparent)] dark:bg-dark-color/50"></div>
+            <div className="absolute -inset-y-8 right-0 w-px bg-accent [mask-image:linear-gradient(to_top,transparent,white_4rem,white_calc(100%-4rem),transparent)]"></div>
+            <div className="absolute -inset-y-8 left-0 w-px bg-accent [mask-image:linear-gradient(to_top,transparent,white_4rem,white_calc(100%-4rem),transparent)]"></div>
+            <div className="absolute -inset-x-8 bottom-0 h-px bg-accent [mask-image:linear-gradient(to_left,transparent,white_4rem,white_calc(100%-4rem),transparent)]"></div>
+            <div className="absolute -inset-x-8 top-0 h-px bg-accent [mask-image:linear-gradient(to_left,transparent,white_4rem,white_calc(100%-4rem),transparent)]"></div>
           </div>
         </figure>
         <div className="flex flex-col gap-1 pr-8">
@@ -75,7 +75,7 @@ const Hero: FC<HeroProps> = ({}) => {
                   target="_blank"
                   rel="noopener noreferrer"
                   key={network}
-                  className="inline-flex size-8 items-center justify-center rounded-md p-1 text-light-color transition-all duration-500 ease-linear hover:bg-light-button-accent hover:text-light-text-inverted dark:text-dark-color dark:hover:bg-dark-button-accent dark:hover:text-dark-text-inverted"
+                  className="inline-flex size-8 items-center justify-center rounded-md p-1 text-accent-foreground transition-all duration-500 ease-linear hover:bg-accent hover:text-white"
                 >
                   {Icon}
                 </a>

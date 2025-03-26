@@ -29,7 +29,7 @@ const ContactButton: FC<CopyButtonProps> = ({ content }) => {
       )}
       <button
         onClick={() => handleClick()}
-        className="inline-flex size-8 items-center justify-center rounded-md p-1 text-light-color transition-all duration-500 ease-linear hover:bg-light-button-accent hover:text-light-text-inverted dark:text-dark-color dark:hover:bg-dark-button-accent dark:hover:text-dark-text-inverted"
+        className="inline-flex size-8 items-center justify-center rounded-md p-1 text-accent-foreground transition-all duration-500 ease-linear hover:bg-accent hover:text-white"
       >
         {copied ? (
           <Check size={16} className="text-green-500" />

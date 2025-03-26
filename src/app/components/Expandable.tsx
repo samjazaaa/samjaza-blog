@@ -16,7 +16,7 @@ const Expandable: FC<ExpandableProps> = ({ children }) => {
   return (
     <>
       <div
-        className={`relative flex flex-col gap-4 max-sm:h-auto md:after:absolute md:after:bottom-0 md:after:h-12 md:after:w-full md:after:bg-gradient-to-t md:after:from-light-bg md:after:content-[''] dark:md:after:from-dark-bg dark:md:after:to-dark-bg/0 ${open ? "after:hidden" : "h-12 overflow-hidden"}`}
+        className={`relative flex flex-col gap-4 max-sm:h-auto md:after:absolute md:after:bottom-0 md:after:h-12 md:after:w-full md:after:bg-gradient-to-t md:after:from-background md:after:content-[''] dark:md:after:to-background/0 ${open ? "after:hidden" : "h-12 overflow-hidden"}`}
       >
         {children}
       </div>

@@ -92,7 +92,7 @@ const Education: FC<EducationProps> = ({ className }) => {
                     <a
                       href={url}
                       target="_blank"
-                      className="group flex items-center gap-2 decoration-dotted underline-offset-4 hover:text-light-color hover:underline dark:hover:text-dark-color"
+                      className="group flex items-center gap-2 decoration-dotted underline-offset-4 hover:text-accent-foreground hover:underline"
                     >
                       {institution}
                     </a>
@@ -126,7 +126,7 @@ const Education: FC<EducationProps> = ({ className }) => {
                       <a
                         href={url}
                         target="_blank"
-                        className="group flex items-center gap-2 text-foreground decoration-dotted underline-offset-4 hover:text-light-color hover:underline dark:hover:text-dark-color"
+                        className="group flex items-center gap-2 text-foreground decoration-dotted underline-offset-4 hover:text-accent-foreground hover:underline"
                       >
                         {name}
                       </a>

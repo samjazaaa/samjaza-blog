@@ -133,8 +133,8 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                     <time dateTime={startDate}>{startYear}</time> -{" "}
                     <time dateTime={endDate}>{endYear}</time>
                   </header>
-                  <div className="relative flex flex-col pb-6 before:absolute before:-ml-6 before:mt-2 before:h-full before:w-px before:bg-light-muted before:dark:bg-dark-muted sm:col-span-10">
-                    <div className="absolute mt-2 h-2 w-2 -translate-x-[1.71rem] rounded-full bg-light-muted ring ring-light-bg dark:bg-dark-muted dark:ring-dark-bg" />
+                  <div className="relative flex flex-col pb-6 before:absolute before:-ml-6 before:mt-2 before:h-full before:w-px before:bg-muted sm:col-span-10">
+                    <div className="absolute mt-2 h-2 w-2 -translate-x-[1.71rem] rounded-full bg-muted ring ring-background" />
                     <h3>
                       <div
                         className="group/link inline-flex items-center text-lg leading-tight focus-visible:text-amber-500"
@@ -144,7 +144,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                           {position} <span>@</span>{" "}
                           {url ? (
                             <a
-                              className="text-light-color dark:text-dark-color"
+                              className="text-accent-foreground"
                               href={url}
                               title={name}
                               target="_blank"
@@ -155,7 +155,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                             <span>{name}</span>
                           )}
                           {url && (
-                            <span className="inline-block text-light-color dark:text-dark-color">
+                            <span className="inline-block text-accent-foreground">
                               <ArrowUpRight
                                 size={16}
                                 className="ml-1 inline-block h-4 w-4 shrink-0 translate-y-px transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 group-focus-visible/link:-translate-y-1 group-focus-visible/link:translate-x-1 motion-reduce:transition-none"
@@ -180,14 +180,14 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                             {Array.isArray(summary) ? (
                               summary.map((item, index) => (
                                 <li
-                                  className="ml-4 marker:text-light-color dark:marker:text-dark-color"
+                                  className="ml-4 marker:text-accent-foreground"
                                   key={index}
                                 >
                                   {item}
                                 </li>
                               ))
                             ) : (
-                              <li className="ml-4 marker:text-light-color dark:marker:text-dark-color">
+                              <li className="ml-4 marker:text-accent-foreground">
                                 {summary}
                               </li>
                             )}
@@ -204,7 +204,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                                 {responsabilities.map(
                                   (responsability, index) => (
                                     <li
-                                      className="ml-4 marker:text-light-color dark:marker:text-dark-color"
+                                      className="ml-4 marker:text-accent-foreground"
                                       key={index}
                                     >
                                       {responsability}
@@ -220,7 +220,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                               <ul className="flex list-disc flex-col gap-2 text-muted-foreground">
                                 {achievements.map((achievement, index) => (
                                   <li
-                                    className="ml-4 marker:text-light-color dark:marker:text-dark-color"
+                                    className="ml-4 marker:text-accent-foreground"
                                     key={index}
                                   >
                                     {achievement}
@@ -240,7 +240,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                             return (
                               <li
                                 key={index}
-                                className="flex items-center gap-1 rounded-md border border-solid border-light-color/20 bg-light-button-accent/20 px-2 py-0.5 text-xs text-light-color dark:border-dark-color/20 dark:bg-dark-button-accent/20 dark:text-dark-color"
+                                className="flex items-center gap-1 rounded-md border border-solid border-accent-foreground/20 bg-accent/20 px-2 py-0.5 text-xs text-accent-foreground"
                               >
                                 {skill.Icon && skill.Icon}{" "}
                                 <span>{skill.name}</span>

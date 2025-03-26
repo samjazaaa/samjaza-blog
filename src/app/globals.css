@@ -33,10 +33,11 @@
     color-scheme: dark;
   }
 }
-
+/*
 html {
   min-width: 360px;
 }
+*/
 
 .prose .anchor {
   @apply invisible absolute no-underline;
@@ -154,14 +155,6 @@ table {
   text-wrap: balance;
 }
 
-/*
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-*/
-
 @layer base {
   :root {
     --background: 245 245 245;
@@ -176,8 +169,8 @@ body {
     --secondary-foreground: 240 5.9% 10%;
     --muted: 200 200 200;
     --muted-foreground: 120 120 120;
-    --accent: 240 4.8% 95.9%;
-    --accent-foreground: 240 5.9% 10%;
+    --accent: 249 115 22;
+    --accent-foreground: 249 115 22;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 240 5.9% 90%;
@@ -191,7 +184,6 @@ body {
     --radius: 0.5rem;
   }
   .dark {
-    /*--background: 240 10% 3.9%; */
     --background: 12 12 12;
     --foreground: 255 255 255;
     --card: 240 10% 3.9%;
@@ -204,8 +196,8 @@ body {
     --secondary-foreground: 0 0% 98%;
     --muted: 36 36 36;
     --muted-foreground: 150 150 150;
-    --accent: 240 3.7% 15.9%;
-    --accent-foreground: 0 0% 98%;
+    --accent: 227 77 10;
+    --accent-foreground: 227 77 10;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
     --border: 240 3.7% 15.9%;

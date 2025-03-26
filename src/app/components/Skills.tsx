@@ -132,11 +132,7 @@ const Skills: FC<SkillsProps> = ({ className }) => {
               key={name}
               className="flex items-center gap-1 rounded-md px-2 py-0.5 text-sm text-muted-foreground"
             >
-              {Icon && (
-                <span className="text-light-color dark:text-dark-color">
-                  {Icon}
-                </span>
-              )}{" "}
+              {Icon && <span className="text-accent-foreground">{Icon}</span>}{" "}
               <span>{name}</span>
             </li>
           );
