@@ -97,10 +97,8 @@ const Education: FC<EducationProps> = ({ className }) => {
                       {institution}
                     </a>
                   </h3>
-                  <div className="text-sm text-light-text-muted dark:text-dark-text-muted">
-                    {area}
-                  </div>
-                  <time className="right-0 top-0 text-xs text-light-text-muted md:absolute md:block dark:text-dark-text-muted">
+                  <div className="text-sm text-muted-foreground">{area}</div>
+                  <time className="right-0 top-0 text-xs text-muted-foreground md:absolute md:block">
                     {years}
                   </time>
                 </div>
@@ -128,15 +126,15 @@ const Education: FC<EducationProps> = ({ className }) => {
                       <a
                         href={url}
                         target="_blank"
-                        className="group flex items-center gap-2 text-light-text decoration-dotted underline-offset-4 hover:text-light-color hover:underline dark:text-dark-text dark:hover:text-dark-color"
+                        className="group flex items-center gap-2 text-foreground decoration-dotted underline-offset-4 hover:text-light-color hover:underline dark:hover:text-dark-color"
                       >
                         {name}
                       </a>
                     </h3>
-                    <div className="text-sm text-light-text-muted dark:text-dark-text-muted">
+                    <div className="text-sm text-muted-foreground">
                       {issuer}
                     </div>
-                    <time className="right-0 top-0 text-xs text-light-text-muted md:absolute md:block dark:text-dark-text-muted">
+                    <time className="right-0 top-0 text-xs text-muted-foreground md:absolute md:block">
                       {certificateYear}
                     </time>
                   </div>

@@ -72,7 +72,7 @@ const Projects: FC<ProjectsProps> = ({ className }) => {
               <div
                 key={name}
                 role="contentinfo"
-                className="grid-span-1 bg-light-button-muted/50 dark:bg-dark-button-muted/50 relative flex flex-col rounded-md p-5 shadow-sm ring-1 ring-light-muted dark:ring-dark-muted"
+                className="grid-span-1 relative flex flex-col rounded-md bg-light-button-muted/50 p-5 shadow-sm ring-1 ring-light-muted dark:bg-dark-button-muted/50 dark:ring-dark-muted"
               >
                 <div className="flex items-center justify-between space-x-[10px]">
                   <div className="flex items-center gap-2">
@@ -109,10 +109,8 @@ const Projects: FC<ProjectsProps> = ({ className }) => {
                   )}
                 </div>
 
-                <p className="py-3 text-sm text-light-text dark:text-dark-text">
-                  {description}
-                </p>
-                <ul className="ml-4 mt-1 list-disc space-y-1 text-sm text-light-text-muted dark:text-dark-text-muted">
+                <p className="py-3 text-sm text-foreground">{description}</p>
+                <ul className="ml-4 mt-1 list-disc space-y-1 text-sm text-muted-foreground">
                   {highlights.map((highlight, index) => (
                     <li key={index}>{highlight}</li>
                   ))}

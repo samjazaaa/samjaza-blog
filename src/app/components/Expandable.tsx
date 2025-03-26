@@ -21,7 +21,7 @@ const Expandable: FC<ExpandableProps> = ({ children }) => {
         {children}
       </div>
       <button
-        className="group/more flex w-fit cursor-pointer items-center justify-center gap-1.5 text-xs text-light-text-muted underline transition-all hover:text-light-text dark:text-dark-text-muted dark:hover:text-dark-text"
+        className="group/more flex w-fit cursor-pointer items-center justify-center gap-1.5 text-xs text-muted-foreground underline transition-all hover:text-foreground"
         onClick={() => toggleExpand()}
       >
         {open ? (

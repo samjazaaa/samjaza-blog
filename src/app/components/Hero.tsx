@@ -58,10 +58,10 @@ const Hero: FC<HeroProps> = ({}) => {
         </figure>
         <div className="flex flex-col gap-1 pr-8">
           <h1 className="text-4xl font-bold">Felix | Samjaza</h1>
-          <h2 className="text-balance text-base text-light-text-muted dark:text-dark-text-muted">
+          <h2 className="text-balance text-base text-muted-foreground">
             Professional Amateur
           </h2>
-          <div className="flex items-center gap-2 pt-2 text-sm text-light-text-muted dark:text-dark-text-muted">
+          <div className="flex items-center gap-2 pt-2 text-sm text-muted-foreground">
             <Globe size={12} />
             Erlangen, Germany
           </div>

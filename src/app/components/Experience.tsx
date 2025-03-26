@@ -133,7 +133,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                     <time dateTime={startDate}>{startYear}</time> -{" "}
                     <time dateTime={endDate}>{endYear}</time>
                   </header>
-                  <div className="relative flex flex-col pb-6 before:absolute before:-ml-6 before:mt-2 before:h-full before:w-px before:bg-light-muted sm:col-span-10 before:dark:bg-dark-muted">
+                  <div className="relative flex flex-col pb-6 before:absolute before:-ml-6 before:mt-2 before:h-full before:w-px before:bg-light-muted before:dark:bg-dark-muted sm:col-span-10">
                     <div className="absolute mt-2 h-2 w-2 -translate-x-[1.71rem] rounded-full bg-light-muted ring ring-light-bg dark:bg-dark-muted dark:ring-dark-bg" />
                     <h3>
                       <div
@@ -167,7 +167,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                       </div>
                     </h3>
                     {(location || location_type) && (
-                      <div className="text-xs text-light-text-muted dark:text-dark-text-muted">
+                      <div className="text-xs text-muted-foreground">
                         {location} {location && location_type && "-"}{" "}
                         {location_type}
                       </div>
@@ -176,7 +176,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                       {summary && (
                         <div className="flex flex-col gap-1">
                           <h4>Summary:</h4>
-                          <ul className="flex list-disc flex-col gap-2 text-light-text-muted dark:text-dark-text-muted">
+                          <ul className="flex list-disc flex-col gap-2 text-muted-foreground">
                             {Array.isArray(summary) ? (
                               summary.map((item, index) => (
                                 <li
@@ -200,7 +200,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                           {responsabilities && (
                             <div className="flex flex-col gap-1">
                               <h4>Responsabilities:</h4>
-                              <ul className="flex list-disc flex-col gap-2 text-light-text-muted dark:text-dark-text-muted">
+                              <ul className="flex list-disc flex-col gap-2 text-muted-foreground">
                                 {responsabilities.map(
                                   (responsability, index) => (
                                     <li
@@ -217,7 +217,7 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                           {achievements && (
                             <div className="flex flex-col gap-1">
                               <h4>Achievements:</h4>
-                              <ul className="flex list-disc flex-col gap-2 text-light-text-muted dark:text-dark-text-muted">
+                              <ul className="flex list-disc flex-col gap-2 text-muted-foreground">
                                 {achievements.map((achievement, index) => (
                                   <li
                                     className="ml-4 marker:text-light-color dark:marker:text-dark-color"

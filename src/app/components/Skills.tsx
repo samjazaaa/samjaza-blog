@@ -130,7 +130,7 @@ const Skills: FC<SkillsProps> = ({ className }) => {
           return (
             <li
               key={name}
-              className="flex items-center gap-1 rounded-md px-2 py-0.5 text-sm text-light-text-muted dark:text-dark-text-muted"
+              className="flex items-center gap-1 rounded-md px-2 py-0.5 text-sm text-muted-foreground"
             >
               {Icon && (
                 <span className="text-light-color dark:text-dark-color">

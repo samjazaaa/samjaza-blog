@@ -55,7 +55,7 @@ export default function RootLayout({
     <html
       lang="en"
       className={cx(
-        "bg-light-bg text-light-text dark:bg-dark-bg dark:text-dark-text",
+        "bg-background text-foreground",
         geistSans.variable,
         geistMono.variable,
       )}
