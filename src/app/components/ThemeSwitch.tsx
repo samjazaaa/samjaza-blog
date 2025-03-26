@@ -1,54 +1,41 @@
 "use client";
-import { SunMoon } from "lucide-react";
+import { SunMoon, Moon, Sun } from "lucide-react";
+import { useTheme } from "next-themes";
 import { FC, useState } from "react";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "./ui/DropdownMenu";
+import { Button } from "./ui/Button";
 
 interface ThemeSwitchProps {}
 
 const ThemeSwitch: FC<ThemeSwitchProps> = ({}) => {
-  const systemTheme = "dark"; // TODO window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-
-  const getInitialTheme = () => {
-    const stored = null; // TODO localStorage.getItem("theme");
-
-    if (stored !== null) {
-      return stored;
-    }
-    return systemTheme;
-  };
-
-  const [currentTheme, setCurrentTheme] = useState<string>(getInitialTheme());
-
-  const changeTheme = (value: string) => {
-    setCurrentTheme(value);
-    const appliedTheme = value === "system" ? systemTheme : value;
-    // TODO this is not working; replace with proper theme provider
-    document.documentElement.classList.remove("light", "dark");
-    document.documentElement.classList.add(appliedTheme);
-    localStorage.setItem("theme", value);
-  };
+  const { setTheme } = useTheme();
 
   return (
-    <div className="inline-flex items-center">
-      <div className="group/theme flex items-center gap-2">
-        <label
-          htmlFor="themeSwitch"
-          className="flex items-center gap-1 text-sm font-medium leading-6 text-light-text transition-transform ease-in-out group-hover/theme:rotate-45 dark:text-dark-text"
-        >
-          <SunMoon size={24} />
-        </label>
-        <select
-          id="themeSwitch"
-          name="themeSwitch"
-          className="block w-full rounded-md border-0 py-1.5 pl-3 pr-10 text-light-text ring-1 ring-inset ring-light-muted focus:ring-2 focus:ring-light-color sm:text-sm sm:leading-6 dark:text-dark-text dark:ring-dark-muted dark:focus:ring-dark-color"
-          value={currentTheme}
-          onChange={(e) => changeTheme(e.target.value)}
-        >
-          <option value="system">System</option>
-          <option value="dark">Dark</option>
-          <option value="light">Light</option>
-        </select>
-      </div>
-    </div>
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Button variant="outline" size="icon">
+          <Sun className="h-[1.2rem] w-[1.2rem] rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
+          <Moon className="absolute h-[1.2rem] w-[1.2rem] rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
+          <span className="sr-only">Toggle theme</span>
+        </Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent align="start">
+        <DropdownMenuItem onClick={() => setTheme("light")}>
+          Light
+        </DropdownMenuItem>
+        <DropdownMenuItem onClick={() => setTheme("dark")}>
+          Dark
+        </DropdownMenuItem>
+        <DropdownMenuItem onClick={() => setTheme("system")}>
+          System
+        </DropdownMenuItem>
+      </DropdownMenuContent>
+    </DropdownMenu>
   );
 };
 
