@@ -12,6 +12,7 @@ import {
   SiCss3,
 } from "@icons-pack/react-simple-icons";
 import Expandable from "./Expandable";
+import { Badge } from "./ui/Badge";
 
 interface ExperienceProps {
   className?: string;
@@ -238,13 +239,14 @@ const Experience: FC<ExperienceProps> = ({ className = "" }) => {
                         >
                           {skills.map((skill, index) => {
                             return (
-                              <li
+                              <Badge
+                                variant="outline"
                                 key={index}
-                                className="flex items-center gap-1 rounded-md border border-solid border-accent-foreground/20 bg-accent/20 px-2 py-0.5 text-xs text-accent-foreground"
+                                className="flex items-center gap-1 border-accent-foreground text-accent-foreground"
                               >
                                 {skill.Icon && skill.Icon}{" "}
                                 <span>{skill.name}</span>
-                              </li>
+                              </Badge>
                             );
                           })}
                         </ul>
