@@ -1,0 +1,74 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CV",
+  "description": "A parsable representation of a CV",
+  "type": "object",
+  "properties": {
+    "personalInfo": {
+      "description": "Main personal information",
+      "type": "object",
+      "properties": {
+        "name": {
+          "description": "Name",
+          "type": "string"
+        },
+        "position": {
+          "description": "Current position",
+          "type": "string"
+        },
+        "email": {
+          "description": "Mail address",
+          "type": "string"
+        },
+        "phone": {
+          "description": "Phone number. Currently not used.",
+          "type": "string"
+        },
+        "url": {
+          "description": "Url of homepage",
+          "type": "string"
+        },
+        "bio": {
+          "description": "Short bio summary",
+          "type": "string"
+        },
+        "location": {},
+        "profiles": {}
+      },
+      "required": ["name", "position", "email", "bio", "location", "profiles"]
+    },
+    "work": {
+      "description": "",
+      "type": "array"
+    },
+    "education": {
+      "description": "",
+      "type": "array"
+    },
+    "certificates": {
+      "description": "",
+      "type": "array"
+    },
+    "skills": {
+      "description": "",
+      "type": "array"
+    },
+    "languages": {
+      "description": "",
+      "type": "array"
+    },
+    "interests": {
+      "description": "",
+      "type": "array"
+    },
+    "references": {
+      "description": "",
+      "type": "array"
+    },
+    "projects": {
+      "description": "",
+      "type": "array"
+    }
+  },
+  "required": ["personalInfo"]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "./cv.schema.json",
+  "personalInfo": {
+    "name": "Felix | Samjaza",
+    "position": "Professional Amateur",
+    "email": "test@example.com",
+    "url": "samjaza.com",
+    "bio": "Currently this is just some placeholder text. It describes what I do or something like that. Also it contains more text that fills up this empty space until I know what I want to type here.",
+    "location": "TODO",
+    "profiles": []
+  }
+}
