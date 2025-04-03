@@ -32,42 +32,117 @@
           "description": "Short bio summary",
           "type": "string"
         },
-        "location": {},
-        "profiles": {}
+        "location": {
+          "description": "Current home location",
+          "type": "object",
+          "properties": {
+            "city": {
+              "description": "City name",
+              "type": "string"
+            },
+            "country": {
+              "description": "Country name",
+              "type": "string"
+            }
+          },
+          "required": ["city", "country"]
+        },
+        "profiles": {
+          "description": "Social media profiles",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "network": {
+                "description": "Name of the network",
+                "type": "string"
+              },
+              "username": {
+                "description": "Username/handle for the network",
+                "type": "string"
+              },
+              "url": {
+                "description": "Link to the profile",
+                "type": "string"
+              }
+            },
+            "required": ["network", "url"]
+          }
+        }
       },
       "required": ["name", "position", "email", "bio", "location", "profiles"]
     },
     "work": {
-      "description": "",
-      "type": "array"
+      "description": "List of previous work experience",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
     },
     "education": {
       "description": "",
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
     },
     "certificates": {
       "description": "",
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
     },
     "skills": {
       "description": "",
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
     },
     "languages": {
       "description": "",
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
     },
     "interests": {
       "description": "",
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
     },
     "references": {
       "description": "",
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
     },
     "projects": {
       "description": "",
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
     }
   },
   "required": ["personalInfo"]
