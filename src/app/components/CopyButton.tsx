@@ -6,7 +6,7 @@ interface CopyButtonProps {
   content: string;
 }
 
-const ContactButton: FC<CopyButtonProps> = ({ content }) => {
+const CopyButton: FC<CopyButtonProps> = ({ content }) => {
   const [copied, setCopied] = useState<Boolean>(false);
 
   const handleClick = () => {
@@ -41,4 +41,4 @@ const ContactButton: FC<CopyButtonProps> = ({ content }) => {
   );
 };
 
-export default ContactButton;
+export default CopyButton;
