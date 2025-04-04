@@ -145,5 +145,13 @@
       }
     }
   },
-  "required": ["personalInfo"]
+  "required": [
+    "personalInfo",
+    "work",
+    "education",
+    "certificates",
+    "skills",
+    "languages",
+    "projects"
+  ]
 }
