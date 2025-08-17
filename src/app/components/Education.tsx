@@ -1,76 +1,15 @@
 import { FC } from "react";
 import MainSection from "./MainSection";
 import { GraduationCap, ScrollText } from "lucide-react";
+import cv from "../../cv.json";
 
 interface EducationProps {
   className?: string;
 }
 
 const Education: FC<EducationProps> = ({ className }) => {
-  const education: {
-    institution: string;
-    url: string;
-    area: string;
-    studyType: string;
-    startDate: string;
-    endDate: string;
-    score: string;
-    courses: string[];
-  }[] = [
-    {
-      institution: "State University",
-      url: "https://stateuniversity.edu",
-      area: "Computer Science",
-      studyType: "Bachelor",
-      startDate: "2018-09-01",
-      endDate: "2022-05-01",
-      score: "3.8",
-      courses: [
-        "CS101 - Introduction to Computer Science",
-        "CS102 - Data Structures",
-      ],
-    },
-    {
-      institution: "Tech Institute",
-      url: "https://techinstitute.edu",
-      area: "Software Engineering",
-      studyType: "Master",
-      startDate: "2020-09-01",
-      endDate: "2022-12-01",
-      score: "3.9",
-      courses: [
-        "SE201 - Advanced Software Development",
-        "SE202 - Software Architecture and Design",
-      ],
-    },
-    {
-      institution: "City College",
-      url: "https://citycollege.edu",
-      area: "Information Technology",
-      studyType: "Associate Degree",
-      startDate: "2017-01-01",
-      endDate: "2019-12-01",
-      score: "3.7",
-      courses: [
-        "IT101 - Networking Fundamentals",
-        "IT102 - Database Management Systems",
-      ],
-    },
-  ];
-
-  const certificates: {
-    name: string;
-    date: string;
-    issuer: string;
-    url: string;
-  }[] = [
-    {
-      name: "Full Stack Web Development",
-      date: "2023-05-01",
-      issuer: "Online University",
-      url: "https://onlineuniversity.com/certificates/fullstack",
-    },
-  ];
+  const education = cv.education;
+  const certificates = cv.certificates;
 
   return (
     <MainSection title="Education" className={className}>
