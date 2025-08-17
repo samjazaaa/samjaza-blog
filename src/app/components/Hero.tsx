@@ -1,42 +1,15 @@
-import { Github, Globe, Linkedin, Twitter, Box } from "lucide-react";
+import { getIcon } from "@/lib/utils";
+import { Globe } from "lucide-react";
 import Image from "next/image";
-import React, { FC } from "react";
+import { FC } from "react";
+import cv from "../../cv.json";
 import CopyButton from "./CopyButton";
 import MainSection from "./MainSection";
 
 interface HeroProps {}
 
 const Hero: FC<HeroProps> = ({}) => {
-  const profiles: {
-    network: string;
-    username?: string;
-    url: string;
-    Icon: React.ReactElement;
-  }[] = [
-    {
-      network: "LinkedIn",
-      url: "https://www.linkedin.com/in/felix-kn%C3%B6rr-99418b212/",
-      Icon: <Linkedin size={14} />,
-    },
-    {
-      network: "X",
-      username: "Samjazaaa",
-      url: "https://x.com/Samjazaaa",
-      Icon: <Twitter size={14} />,
-    },
-    {
-      network: "GitHub",
-      username: "samjazaaa",
-      url: "https://github.com/samjazaaa",
-      Icon: <Github size={14} />,
-    },
-    {
-      network: "HackTheBox",
-      username: "Samjaza",
-      url: "https://app.hackthebox.com/profile/990637",
-      Icon: <Box size={14} />,
-    },
-  ];
+  const profiles = cv.personalInfo.profiles;
 
   return (
     <MainSection>
@@ -67,17 +40,18 @@ const Hero: FC<HeroProps> = ({}) => {
           </div>
           <footer className="mt-2 flex gap-1 text-sm">
             <CopyButton content="foo@bar.com" />
-            {profiles.map(({ network, url, Icon }) => {
+            {profiles.map((profile) => {
+              const ProfileIcon = getIcon(profile.network);
               return (
                 <a
-                  href={url}
-                  title={`Visit Samjaza's profile on ${network}`}
+                  href={profile.url}
+                  title={`Visit Samjaza's profile on ${profile.network}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  key={network}
+                  key={profile.network}
                   className="inline-flex size-8 items-center justify-center rounded-md p-1 text-accent-foreground transition-all duration-500 ease-linear hover:bg-accent hover:text-white"
                 >
-                  {Icon}
+                  {ProfileIcon && <ProfileIcon className="w-[14]" />}
                 </a>
               );
             })}
