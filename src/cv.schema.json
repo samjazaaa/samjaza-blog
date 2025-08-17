@@ -77,71 +77,227 @@
       "type": "array",
       "items": {
         "type": "object",
-        "properties": {},
-        "required": []
+        "properties": {
+          "name": {
+            "description": "Name of the company/workplace",
+            "type": "string"
+          },
+          "position": {
+            "description": "Position",
+            "type": "string"
+          },
+          "location_type": {
+            "description": "On site, remote or hybrid",
+            "type": "string",
+            "enum": ["On site", "Remote", "Hybrid"]
+          },
+          "location": {
+            "description": "Physical location of the workplace",
+            "type": "string"
+          },
+          "url": {
+            "description": "Company website",
+            "type": "string"
+          },
+          "startDate": {
+            "description": "Start date of employment",
+            "type": "string",
+            "format": "date"
+          },
+          "endDate": {
+            "description": "End date of employment",
+            "type": ["string", "null"],
+            "format": "date"
+          },
+          "summary": {
+            "description": "Brief description of role",
+            "type": "string"
+          },
+          "highlights": {
+            "description": "Key highlights",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "responsibilities": {
+            "description": "Key responsibilities",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "achievements": {
+            "description": "Notable achievements",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "skills": {
+            "description": "Skills used in the role",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": ["name", "position", "location_type", "startDate"]
       }
     },
     "education": {
-      "description": "",
+      "description": "Educational background",
       "type": "array",
       "items": {
         "type": "object",
-        "properties": {},
-        "required": []
+        "properties": {
+          "institution": {
+            "description": "Name of the institution",
+            "type": "string"
+          },
+          "url": {
+            "description": "Institution website",
+            "type": "string"
+          },
+          "area": {
+            "description": "Field of study",
+            "type": "string"
+          },
+          "studyType": {
+            "description": "Type of degree",
+            "type": "string"
+          },
+          "startDate": {
+            "description": "Start date",
+            "type": "string",
+            "format": "date"
+          },
+          "endDate": {
+            "description": "End date",
+            "type": "string",
+            "format": "date"
+          },
+          "score": {
+            "description": "GPA or grade",
+            "type": "string"
+          },
+          "courses": {
+            "description": "List of courses taken",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": ["institution", "area", "studyType", "startDate"]
       }
     },
     "certificates": {
-      "description": "",
+      "description": "Professional certifications",
       "type": "array",
       "items": {
         "type": "object",
-        "properties": {},
-        "required": []
+        "properties": {
+          "name": {
+            "description": "Name of certification",
+            "type": "string"
+          },
+          "date": {
+            "description": "Date obtained",
+            "type": "string",
+            "format": "date"
+          },
+          "issuer": {
+            "description": "Certification issuer",
+            "type": "string"
+          },
+          "url": {
+            "description": "URL to verify certification",
+            "type": "string"
+          }
+        },
+        "required": ["name", "date", "issuer"]
       }
     },
     "skills": {
-      "description": "",
+      "description": "Professional skills",
       "type": "array",
       "items": {
         "type": "object",
-        "properties": {},
-        "required": []
+        "properties": {
+          "name": {
+            "description": "Skill name",
+            "type": "string"
+          },
+          "level": {
+            "description": "Proficiency level",
+            "type": "string",
+            "enum": ["Beginner", "Intermediate", "Expert"]
+          },
+          "keywords": {
+            "description": "Related keywords",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": ["name", "level"]
       }
     },
     "languages": {
-      "description": "",
+      "description": "Language proficiency",
       "type": "array",
       "items": {
         "type": "object",
-        "properties": {},
-        "required": []
-      }
-    },
-    "interests": {
-      "description": "",
-      "type": "array",
-      "items": {
-        "type": "object",
-        "properties": {},
-        "required": []
-      }
-    },
-    "references": {
-      "description": "",
-      "type": "array",
-      "items": {
-        "type": "object",
-        "properties": {},
-        "required": []
+        "properties": {
+          "language": {
+            "description": "Language name",
+            "type": "string"
+          },
+          "fluency": {
+            "description": "Fluency level",
+            "type": "string"
+          }
+        },
+        "required": ["language", "fluency"]
       }
     },
     "projects": {
-      "description": "",
+      "description": "Personal or professional projects",
       "type": "array",
       "items": {
         "type": "object",
-        "properties": {},
-        "required": []
+        "properties": {
+          "name": {
+            "description": "Project name",
+            "type": "string"
+          },
+          "isActive": {
+            "description": "Project active",
+            "type": "boolean"
+          },
+          "description": {
+            "description": "Project description",
+            "type": "string"
+          },
+          "highlights": {
+            "description": "highlights of the project",
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "url": {
+            "description": "Project URL",
+            "type": "string"
+          },
+          "github": {
+            "description": "GitHub repository URL",
+            "type": "string"
+          }
+        },
+        "required": ["name", "description"]
       }
     }
   },
