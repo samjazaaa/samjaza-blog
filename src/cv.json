@@ -5,7 +5,7 @@
     "position": "Professional Amateur",
     "email": "test@example.com",
     "url": "samjaza.com",
-    "bio": "Currently this is just some placeholder text. It describes what I do or something like that. Also it contains more text that fills up this empty space until I know what I want to type here.",
+    "bio": "Interested in building and especially breaking all kinds of (web) applications, home servers and games.",
     "location": {
       "city": "Erlangen",
       "country": "Germany"
@@ -34,12 +34,12 @@
   },
   "work": [
     {
-      "name": "Tech Startup",
-      "position": "Junior Web Developer",
-      "location_type": "On site",
-      "location": "Auckland, New Zealand",
-      "url": "https://techstartup.com",
-      "startDate": "2024-01-01",
+      "name": "Capgemini Germany",
+      "position": "Penetration Tester",
+      "location_type": "Hybrid",
+      "location": "Nurenberg, Germany",
+      "url": "https://www.capgemini.com/de-de/",
+      "startDate": "2024-02-01",
       "endDate": null,
       "summary": "Developing and maintaining web applications using JavaScript, HTML, and CSS. Collaborating with the team to implement new features and fix bugs.",
       "highlights": ["Improved website performance by optimizing code"],
