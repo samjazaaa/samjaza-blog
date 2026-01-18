@@ -9,7 +9,8 @@ import MainSection from "./MainSection";
 interface HeroProps {}
 
 const Hero: FC<HeroProps> = ({}) => {
-  const profiles = cv.personalInfo.profiles;
+  const personalInfo = cv.personalInfo;
+  const profiles = personalInfo.profiles;
 
   return (
     <MainSection>
@@ -20,7 +21,7 @@ const Hero: FC<HeroProps> = ({}) => {
             src="/samjaza.png"
             width={128}
             height={128}
-            alt="Samjaza"
+            alt={personalInfo.name}
           />
           <div className="pointer-events-none absolute -inset-2">
             <div className="absolute -inset-y-8 right-0 w-px bg-accent [mask-image:linear-gradient(to_top,transparent,white_4rem,white_calc(100%-4rem),transparent)]"></div>
@@ -30,22 +31,22 @@ const Hero: FC<HeroProps> = ({}) => {
           </div>
         </figure>
         <div className="flex flex-col gap-1 pr-8">
-          <h1 className="text-4xl font-bold">Felix | Samjaza</h1>
+          <h1 className="text-4xl font-bold">{personalInfo.name}</h1>
           <h2 className="text-balance text-base text-muted-foreground">
-            Professional Amateur
+            {personalInfo.position}
           </h2>
           <div className="flex items-center gap-2 pt-2 text-sm text-muted-foreground">
             <Globe size={12} />
-            Erlangen, Germany
+            {personalInfo.location.city}, {personalInfo.location.country}
           </div>
           <footer className="mt-2 flex gap-1 text-sm">
-            <CopyButton content="foo@bar.com" />
+            <CopyButton content={personalInfo.email} />
             {profiles.map((profile) => {
               const ProfileIcon = getIcon(profile.network);
               return (
                 <a
                   href={profile.url}
-                  title={`Visit Samjaza's profile on ${profile.network}`}
+                  title={`Visit ${personalInfo.name}'s profile on ${profile.network}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   key={profile.network}
