@@ -2,7 +2,7 @@
   "$schema": "./cv.schema.json",
   "personalInfo": {
     "name": "Felix | Samjaza",
-    "position": "Professional Amateur",
+    "position": "IT-Security | Penetration Testing",
     "email": "test@example.com",
     "url": "samjaza.com",
     "bio": "Interested in building and especially breaking all kinds of (web) applications, home servers and games.",
