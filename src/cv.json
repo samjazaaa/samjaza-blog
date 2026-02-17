@@ -3,7 +3,7 @@
   "personalInfo": {
     "name": "Felix | Samjaza",
     "position": "IT-Security | Penetration Testing",
-    "email": "test@example.com",
+    "email": "samjaza@example.com",
     "url": "samjaza.com",
     "bio": "Interested in building and especially breaking all kinds of (web) applications, home servers and games.",
     "location": {
@@ -37,62 +37,97 @@
       "name": "Capgemini Germany",
       "position": "Penetration Tester",
       "location_type": "Hybrid",
-      "location": "Nurenberg, Germany",
+      "location": "Nuremberg, Germany",
       "url": "https://www.capgemini.com/de-de/",
       "startDate": "2024-02-01",
       "endDate": null,
-      "summary": "Developing and maintaining web applications using JavaScript, HTML, and CSS. Collaborating with the team to implement new features and fix bugs.",
+      "summary": ["IT Security Consultant with focus on penetration testing"],
       "highlights": ["Improved website performance by optimizing code"],
       "responsibilities": [
-        "Collaborated with senior developers to design and implement web applications using modern JavaScript frameworks.",
-        "Assisted in debugging and optimizing front-end code to ensure smooth user experiences.",
-        "Participated in code reviews and contributed to improving coding standards within the team."
+        "Planning and execution of pentests for webapps, APIs, rich clients and networks.",
+        "Reporting of found vulnerabilities and communication of possible remedation strategies with customers.",
+        "Setup and maintenance of internal pentesting and reporting infrastructure.",
+        "Planning of security awareness and secure coding trainings with challenges."
       ],
       "achievements": [
-        "Developing and maintaining web applications using JavaScript, HTML, and CSS. Collaborating with the team to implement new features and fix bugs."
+        "Over TODO successfull pentests for customers in the sectors automotive, financial services and customs/trade compliance."
       ],
-      "skills": ["React", "Tailwind", "GitHub"]
+      "skills": [
+        "React",
+        "Tailwind",
+        "GitHub",
+        "||",
+        "Burp Suite",
+        "NMAP",
+        "oAuth",
+        "SQL",
+        "Python",
+        "Docker",
+        "Proxmox",
+        "Ansible",
+        "Git"
+      ]
     },
     {
-      "name": "Innovative Solutions",
-      "position": "Junior Software Developer",
+      "name": "MIC Datenverarbeitung",
+      "position": "Software Security Engineer",
       "location_type": "Hybrid",
-      "location": "Wellington, New Zealand",
-      "url": "https://innovativesolutions.com",
-      "startDate": "2022-06-01",
-      "endDate": "2023-06-01",
-      "summary": "Assisting in the development and maintenance of software applications using Python and Django. Collaborating with cross-functional teams to ensure quality and timely delivery of software solutions.",
-      "highlights": [
-        "Contributed to a major project that streamlined internal workflows, improving efficiency by 30%"
+      "location": "Linz, Austria",
+      "url": "https://www.mic-cust.com/",
+      "startDate": "2021-06-01",
+      "endDate": "2024-01-31",
+      "summary": [
+        "Software Security Engineer responsible for the software security of an international customs and trade compliance SaaS solution"
+      ],
+      "highlights": [""],
+      "responsibilities": [
+        "Creation and implementation of a Secure Software Development Lifecycle (SSDLC) with automated security checks, pentests and security trainings.",
+        "Assisting in audits of the development process according to ISO 27001 and TISAX.",
+        "Code reviews and analysis of security findings from scanning tools and external pentests."
+      ],
+      "achievements": [
+        "Successfully adoption of the newly defined SSDLC from the four main development teams.",
+        "Structured reduction of existing vulnerabilities in legacy code.",
+        "Successfull initial ISO 27001 certification."
+      ],
+      "skills": [
+        "Java",
+        "TypeScript",
+        "Python",
+        "SQL",
+        "Git",
+        "CI/CD",
+        "Docker",
+        "Jenkins",
+        "React"
+      ]
+    },
+    {
+      "name": "MIC Logistik",
+      "position": "Working Student for Application Support",
+      "location_type": "On site",
+      "location": "Erlangen, Germany",
+      "url": "https://www.mic-cust.com/",
+      "startDate": "2020-01-01",
+      "endDate": "2021-06-01",
+      "summary": [
+        "Working Student as 3rd level Application Support for a large Customs and Trade Compliance SaaS Application"
       ],
       "responsibilities": [
-        "Developed and maintained backend services using Python and Django.",
-        "Worked closely with front-end developers to integrate user-facing elements with server-side logic.",
-        "Participated in daily stand-ups and bi-weekly sprint planning meetings to ensure alignment with project goals."
+        "Solving technical application issues.",
+        "Communication between customers and development teams for change requests and bugs.",
+        "Testing of new changes.",
+        "Creation of reports."
       ],
-      "achievements": [
-        "Successfully implemented a feature that enhanced user authentication, improving security measures."
-      ],
-      "skills": ["Python", "Django", "SQL", "Git"]
-    },
-    {
-      "name": "Web Agency",
-      "position": "Intern Web Developer",
-      "location_type": "Remote",
-      "location": "Sydney, Australia",
-      "startDate": "2022-06-01",
-      "endDate": "2022-12-01",
-      "summary": "Assisted in developing client websites and applications. Gained hands-on experience with front-end and back-end technologies.",
-      "highlights": ["Completed several client projects successfully"],
-      "skills": ["HTML", "CSS"]
+      "skills": ["Java", "SQL"]
     }
   ],
   "education": [
     {
-      "institution": "State University",
-      "url": "https://stateuniversity.edu",
+      "institution": "Friedrich-Alexander-University Erlangen-Nuremberg",
+      "url": "https://www.fau.de",
       "area": "Computer Science",
-      "studyType": "Bachelor",
+      "studyType": "M.Sc.",
       "startDate": "2018-09-01",
       "endDate": "2022-05-01",
       "score": "3.8",

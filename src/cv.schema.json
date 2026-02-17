@@ -111,7 +111,10 @@
           },
           "summary": {
             "description": "Brief description of role",
-            "type": "string"
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           },
           "highlights": {
             "description": "Key highlights",
