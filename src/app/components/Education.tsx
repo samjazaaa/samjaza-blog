@@ -15,7 +15,10 @@ const Education: FC<EducationProps> = ({ className }) => {
     <MainSection title="Education" className={className}>
       <ul className="space-y-4 py-3">
         {education.map(
-          ({ institution, startDate, endDate, area, url }, index) => {
+          (
+            { institution, startDate, endDate, area, studyType, url },
+            index,
+          ) => {
             const startYear = new Date(startDate).getFullYear();
             const endYear = new Date(endDate).getFullYear();
             const years = `${startYear} - ${endYear}`;
@@ -36,7 +39,9 @@ const Education: FC<EducationProps> = ({ className }) => {
                       {institution}
                     </a>
                   </h3>
-                  <div className="text-sm text-muted-foreground">{area}</div>
+                  <div className="text-sm text-muted-foreground">
+                    {studyType} {area}
+                  </div>
                   <time className="right-0 top-0 text-xs text-muted-foreground md:absolute md:block">
                     {years}
                   </time>
