@@ -245,7 +245,7 @@
             }
           }
         },
-        "required": ["name", "level"]
+        "required": ["name"]
       }
     },
     "languages": {
