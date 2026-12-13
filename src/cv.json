@@ -28,7 +28,7 @@
       {
         "network": "HackTheBox",
         "username": "Samjaza",
-        "url": "https://app.hackthebox.com/profile/990637"
+        "url": "https://profile.hackthebox.com/profile/01a08047-94d6-730f-acb6-295bf1c24e20"
       }
     ]
   },
@@ -47,10 +47,11 @@
         "Planning and execution of pentests for webapps, APIs, rich clients and networks.",
         "Reporting of found vulnerabilities and communication of possible remedation strategies with customers.",
         "Setup and maintenance of internal pentesting and reporting infrastructure.",
-        "Planning of security awareness and secure coding trainings with challenges."
+        "Planning of security awareness and secure coding trainings for customers with interactive challenges."
       ],
       "achievements": [
-        "Over TODO successfull pentests for customers in the sectors automotive, financial services and customs/trade compliance."
+        "Over 10 successfull pentests for customers in the sectors automotive, financial services and customs/trade compliance.",
+        "Automation of deployment and upgrades of internal infrastructure."
       ],
       "skills": [
         "Burp Suite",
@@ -138,27 +139,30 @@
   ],
   "certificates": [
     {
+      "name": "OffSec Web Assessor (OSWA)",
+      "date": "2026-05-03",
+      "issuer": "OffSec",
+      "url": "https://credentials.offsec.com/d0481ed6-f2f4-4f5b-8ac1-e1b439c42310#acc.XJa5TBcP"
+    },
+    {
       "name": "Certified Tester Foundation Level (CTFL)",
       "date": "2024-02-20",
       "issuer": "ISTQB",
-      "url": "https://TODO"
+      "url": "https://zertdb.isqi.org/de/certification/verification/t/62370rVAiS_-_%24JH4qu%24"
     }
   ],
   "skills": [
     {
-      "name": "HTML"
-    },
-    {
-      "name": "CSS"
-    },
-    {
-      "name": "JavaScript"
-    },
-    {
-      "name": "Tailwind"
+      "name": "Python"
     },
     {
       "name": "TypeScript"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "Next.js"
     },
     {
       "name": "MySQL"
@@ -168,12 +172,6 @@
     },
     {
       "name": "GitHub"
-    },
-    {
-      "name": "Next.js"
-    },
-    {
-      "name": "React"
     }
   ],
   "languages": [
@@ -189,45 +187,46 @@
   "projects": [
     {
       "name": "Personal Portfolio",
-      "isActive": false,
+      "isActive": true,
       "description": "A personal portfolio website to showcase my projects and skills.",
       "highlights": [
-        "Built with React and Tailwind CSS",
-        "Includes a blog and contact form"
+        "Built with Next.js, React and Tailwind CSS",
+        "Includes a blog and references to other projects"
       ],
-      "url": "https://johndoe.dev",
-      "github": "https://github.com"
+      "url": "https://samjaza.com",
+      "github": "https://github.com/samjazaaa/samjaza-blog"
     },
     {
-      "name": "Weather App",
-      "isActive": true,
-      "description": "A web application that provides weather information for any location.",
-      "highlights": [
-        "Built with JavaScript and OpenWeatherMap API",
-        "Responsive design"
-      ],
-      "url": "https://weatherapp.com"
-    },
-    {
-      "name": "Task Manager",
-      "isActive": true,
-      "description": "A simple task management app to keep track of daily tasks.",
-      "highlights": [
-        "Built with Node.js and MongoDB",
-        "User authentication and CRUD operations"
-      ],
-      "url": "https://taskmanager.com",
-      "github": "https://github.com"
-    },
-    {
-      "name": "E-commerce Site",
+      "name": "Home Lab",
       "isActive": false,
-      "description": "An online store built with Next.js and Stripe for payment processing.",
+      "description": "Local infrastructure that hosts various services for personal use.",
       "highlights": [
-        "Product management and shopping cart functionality",
-        "Secure payment integration"
+        "Automated setup through ansible",
+        "Backup concept to protect critical data",
+        "Some of the included services: Nextcloud, PiHole, Wireguard, Vaultwarden, Sysreptor, Authelia"
       ],
-      "url": "https://ecommerce.com"
+      "github": "https://github.com/samjazaaa/infra"
+    },
+    {
+      "name": "PyDoor",
+      "isActive": false,
+      "description": "TODO",
+      "highlights": ["TODO"],
+      "github": "https://github.com/samjazaaa/PyDoor"
+    },
+    {
+      "name": "DockerCore",
+      "isActive": false,
+      "description": "TODO",
+      "highlights": ["TODO"],
+      "github": "https://github.com/samjazaaa/DockerCore"
+    },
+    {
+      "name": "web-tag",
+      "isActive": false,
+      "description": "TODO",
+      "highlights": ["TODO"],
+      "github": "https://github.com/samjazaaa/web-tag"
     }
   ]
 }
