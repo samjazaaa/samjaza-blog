@@ -210,22 +210,31 @@
     {
       "name": "PyDoor",
       "isActive": false,
-      "description": "TODO",
-      "highlights": ["TODO"],
+      "description": "Python backdoor communicating via ICMP",
+      "highlights": [
+        "Uses ICMP to exchange messages",
+        "Created as part of a university course"
+      ],
       "github": "https://github.com/samjazaaa/PyDoor"
     },
     {
       "name": "DockerCore",
       "isActive": false,
-      "description": "TODO",
-      "highlights": ["TODO"],
+      "description": "Docker builds for various MMO Core projects",
+      "highlights": [
+        "Docker compose stacks for popular MMO projects",
+        "Easy setup and deployment via a single command"
+      ],
       "github": "https://github.com/samjazaaa/DockerCore"
     },
     {
       "name": "web-tag",
       "isActive": false,
-      "description": "TODO",
-      "highlights": ["TODO"],
+      "description": "Simple web app to tag local images and videos",
+      "highlights": [
+        "Manages local media library through searchable tags",
+        "Standalone binary and portable meta data storage"
+      ],
       "github": "https://github.com/samjazaaa/web-tag"
     }
   ]
